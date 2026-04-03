@@ -37,4 +37,6 @@ Le dépôt est organisé comme suit :
 
 ---
 **Auteur :** Félicité ADADE
+
+
 *Passionné par l'analyse de données et la Business Intelligence.*
